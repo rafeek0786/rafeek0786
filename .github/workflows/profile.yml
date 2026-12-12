@@ -11,3 +11,4 @@ jobs:
         with:
           python-version: '3.11'
       - run: python scripts/check_profile.py
+      - run: python -m unittest discover -s tests -v

@@ -1,0 +1,40 @@
+name: Refresh public GitHub evidence
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+      actions: read
+    concurrency:
+      group: public-profile-evidence
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Collect only public metadata
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/update_activity.py
+      - run: python scripts/check_profile.py
+      - run: python -m unittest discover -s tests -v
+      - name: Commit only validated generated evidence
+        shell: bash
+        run: |
+          git add -- data/github-activity.json assets/activity.svg assets/activity-mobile.svg assets/contributions.svg assets/contributions-mobile.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh source-labelled public GitHub evidence'
+          git push origin HEAD:main

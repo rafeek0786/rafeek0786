@@ -1,24 +1,40 @@
-# Portfolio guide
+# Portfolio and evidence guide
 
-This profile presents five independently rebuilt applications and the unchanged original Recipe Card Finder. All five preserve their original tested Python/ML/CV modules, have separate Git histories and local startup instructions, and use distinct interfaces rather than recolored templates. The README links actual screenshots, release checks and limitations.
+## Personal information and scope
 
-## Reading the evidence
+Mohammed Rafeek supplied his name, final-year B.Sc. Artificial Intelligence & Machine Learning studies at Nehru Arts and Science College, Coimbatore, and Data Analyst career goal. He confirmed practiced Python/SQL fundamentals, Microsoft Excel, basic data analysis, data cleaning, machine-learning fundamentals and visualization fundamentals. Advanced Python, advanced SQL, Data Structures and Algorithms, statistical analysis and analytics tools are current learning, not completed expertise.
 
-1. Open a repository README for setup, workflow and screenshots.
-2. Read `docs/VERIFICATION.md` for executed tests, source labels and hardware limits.
-3. Open the linked GitHub Actions run to inspect the actual release CI result.
-4. Distinguish synthetic demonstrations, controlled adapters, actual native inference and operator-run speech checks.
+He confirmed a one-month internship at NoviTech R&D, Coimbatore, and a two-month Infosys Springboard virtual internship. Dates, job titles, duties and achievements were not supplied and are omitted. The exact MarketMind title is his original Infosys internship project title; the current portfolio edition includes later AI-assisted implementation.
 
-JARVIS speech synthesis/recognition passed an operator-run fixed-utterance check. Physical microphone/audio/Windows effects and actual optional LLM inference remain separate unverified work. Attendance and detection physical camera/representative accuracy likewise require separate consented evaluation. No model accuracy is inferred from interface tests.
+Python Basic and SQL Basic certificates were reported, but no certificate records, issuers, dates or verification links were supplied. No credential cards or verified-certificate claims are published. No public LinkedIn URL or professional email was provided, so only verified GitHub contact links are used.
 
-## Profile validation
+## Skills versus project technology
 
-`python scripts/check_profile.py` validates UTF-8, original SVG safety, local links and the six required repository links. The profile has a documentation CI workflow, not a fabricated application test/build badge. External application screenshot links are read-only references to published public files.
+The README distinguishes user-confirmed practiced skills, ongoing learning and code-inspected project toolchains. AI-assisted project implementation is explicitly disclosed. Tool presence, repository language percentages and CI outcomes are not personal skill assessments. There are no proficiency scores, invented years of experience or unsupported languages.
 
-## Pin the six projects
+## Project evidence
 
-GitHub's repository pin layout is managed in the profile UI. Open [your profile](https://github.com/rafeek0786), choose **Customize your pins**, select the six featured repositories, then **Save pins**. This publication does not claim those manual pins were changed.
+1. **ChurnGuard AI:** inspected its README, data/model/API modules, actual published synthetic-data screenshots and test evidence. Classification, evaluation and advisory retention guidance are implemented; no realized business impact or calibrated customer-risk claim.
+2. **MarketMind AI – Small Business Sales Intelligence Platform:** exact title retained. Actual chronological evaluation/forecast/export evidence and navy/amber screenshot are linked. No future-revenue guarantee.
+3. **Presence:** code/documentation support consented local Haar/LBPH matching and attendance history. Public screenshots are synthetic Demo Mode. No face-accuracy, liveness or production-biometric assurance claim.
+4. **Vector Vision:** a showcase label for the unchanged Human Detection System, not a repository or application rename. OpenCV CPU HOG/SVM and bounded frame processing are implemented. No unique-person counting or representative human-accuracy claim.
+5. **JARVIS:** private Qwen, offline recognition and audible British speech were verified before this profile work. **Physical microphone wake-word recognition remains unresolved and deferred at the user's request.** Physical voice-controlled actions are unverified; no autonomous assistant claim.
+6. **Recipe Card Finder:** read-only source inspection of the original Streamlit, SQLite and rule-based ingredient matching implementation. It was not launched, rebuilt, security-audited or altered for this profile. No actual screenshot was available, so only original labelled identity artwork is shown.
+
+Five screenshots are exact copies of existing genuine public application captures. `data/screenshot-provenance.json` records their source repositories and SHA-256 hashes. No private dataset, biometrics, credentials or model assets are included. Six project covers are original identity illustrations, never model results or screenshots.
+
+## Reproducibility and GitHub limitations
+
+The responsive MR system is generated by `scripts/build_artwork.py`. Hero, skills, learning, project covers, experience, activity, roadmap and footer use narrow-screen variants. Body content remains real searchable text with descriptive image alternatives. Animated SVGs have static/reduced-motion behavior; GitHub's renderer may differ by client. No custom README CSS, scripts, embedded canvases or external font dependencies are required.
+
+The collapsed machine-specific startup section is preserved byte-for-byte, checked by a saved SHA-256, and uses environment-relative paths. Actual Windows usernames and private state are not published. Application sources, dependencies, models, accounts and runtimes are outside this profile's write scope.
+
+[Public activity collection policy](ACTIVITY.md) · [Executed verification](VERIFICATION.md)
+
+## Optional repository pins
+
+GitHub's pin layout is a separate account setting. This profile update does not claim to change it. In the profile UI, choose Customize your pins, select the six linked projects and save if desired.
 
 ## Licensing
 
-Profile text and original banner: MIT. Application screenshots are referenced from their respective repositories, whose notices/licenses apply. Badges identify tools used in the actual projects; they are not certifications or employment claims. No invented work history or numeric GitHub statistics are included. Native GitHub activity is linked directly.
+Original profile artwork and source use this repository's MIT license. Screenshots retain their source-repository notices. GitHub data is attributed to its public endpoints. No third-party template or proprietary brand font is bundled.

@@ -1,0 +1,37 @@
+[
+  {
+    "file": "docs/screenshots/churnguard.png",
+    "sha256": "85f254789d61117d2de7036bc13b3ab86ee4fe8b3908a433aaeb391b23ff3352",
+    "source_repository": "https://github.com/rafeek0786/ChurnGuard-AI",
+    "capture": "Existing genuine published application screenshot; synthetic/demo source labels preserved.",
+    "display_title": "ChurnGuard AI"
+  },
+  {
+    "file": "docs/screenshots/marketmind.png",
+    "sha256": "f4dcd32ea7206f2a2b3f893329fa0d5bd79ab7164508bc22d0d3390f28ea6fa8",
+    "source_repository": "https://github.com/rafeek0786/AI-Sales-Forecasting",
+    "capture": "Existing genuine published application screenshot; synthetic/demo source labels preserved.",
+    "display_title": "MarketMind AI \u2013 Small Business Sales Intelligence Platform"
+  },
+  {
+    "file": "docs/screenshots/presence.png",
+    "sha256": "38c70818b424bf73a55270ce58de2802ecd2201e10be4feda916348b73829cbf",
+    "source_repository": "https://github.com/rafeek0786/AI-Face-Recognition-Attendance",
+    "capture": "Existing genuine published application screenshot; synthetic/demo source labels preserved.",
+    "display_title": "Presence \u2014 AI Face Recognition Attendance System"
+  },
+  {
+    "file": "docs/screenshots/vector.png",
+    "sha256": "8d7a754bd5079bf9b539e317ec487b1e2ed3125a1a600f37efa733d3e84dc4ba",
+    "source_repository": "https://github.com/rafeek0786/Human-Detection-System",
+    "capture": "Existing genuine published application screenshot; synthetic/demo source labels preserved.",
+    "display_title": "Vector Vision \u2014 Human Detection System"
+  },
+  {
+    "file": "docs/screenshots/jarvis.png",
+    "sha256": "2e612e807fe0df2ef2833453e47185663cbccb42613a1ce51ee1b22420d21dae",
+    "source_repository": "https://github.com/rafeek0786/AI-Voice-Assistant",
+    "capture": "Existing genuine published application screenshot; synthetic/demo source labels preserved.",
+    "display_title": "JARVIS \u2014 AI Voice Assistant"
+  }
+]
