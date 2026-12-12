@@ -1,7 +1,7 @@
 """Offline, dependency-free validation for the profile repository."""
 from pathlib import Path
 from html.parser import HTMLParser
-import hashlib,json,re,xml.etree.ElementTree as ET
+import ast,hashlib,json,re,xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 PROJECTS=('ChurnGuard-AI','AI-Sales-Forecasting','AI-Face-Recognition-Attendance','Human-Detection-System','AI-Voice-Assistant','recipe-card-finder')
 class Links(HTMLParser):
@@ -52,6 +52,18 @@ def main():
  for record in json.loads((ROOT/'data/screenshot-provenance.json').read_text(encoding='utf-8')):
   assert hashlib.sha256((ROOT/record['file']).read_bytes()).hexdigest()==record['sha256']
   assert record['source_repository'].startswith('https://github.com/rafeek0786/')
+ # Imported brand geometry remains pinned and contains only local SVG primitives.
+ collector=(ROOT/'scripts/update_activity.py').read_text(encoding='utf-8');lines=collector.splitlines(keepends=True)
+ expected=json.loads((ROOT/'data/collector-logic.sha256.json').read_text(encoding='utf-8'))
+ actual={node.name:hashlib.sha256(''.join(lines[node.lineno-1:node.end_lineno]).encode()).hexdigest() for node in ast.parse(collector).body if isinstance(node,ast.FunctionDef) and node.name in expected}
+ assert actual==expected,'Existing bounded public-data collection logic changed'
+ for entry in json.loads((ROOT/'data/brand-sources.json').read_text(encoding='utf-8')):
+  assert hashlib.sha256((ROOT/'assets/vendor'/(entry['name']+'.svg')).read_bytes()).hexdigest()==entry['sha256']
+ paragraphs=set(hashlib.sha256(part.encode()).hexdigest() for part in re.findall(r'<p>.*?</p>',readme,re.S))
+ assert set(json.loads((ROOT/'data/project-prose.sha256.json').read_text(encoding='utf-8'))).issubset(paragraphs),'Protected project descriptions or limitations changed'
+ for slug in ('churnguard','marketmind','presence','vector','jarvis','recipe'):
+  assert f'id="project-{slug}"' in readme and f'href="#project-{slug}"' in readme
+ assert 'Power BI is planned learning' in readme
  data=json.loads((ROOT/'data/github-activity.json').read_text(encoding='utf-8'))
  assert data['owner']=='rafeek0786' and data['schema']==1 and data['generated_at']
  assert data['public_repositories']>=data['original_public_repositories']>=0

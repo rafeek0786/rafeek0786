@@ -31,3 +31,8 @@ python scripts/update_activity.py
 ```
 
 No dependency installation is required for these profile-only scripts. No stored personal credentials are read. Outside GitHub Actions, the collector uses public unauthenticated requests and respects API availability.
+
+
+## Reference-style presentation update — 13 December 2026
+
+The original bounded `request`, `api` and `collect` functions remain unchanged; `data/collector-logic.sha256.json` protects that source. Only their SVG presentation delegates to `scripts/reference_style.py`. The existing refresh now also commits the two factual statistics-strip SVGs, so repository counts remain synchronized. Authentication, public-only ownership validation, request limits and failure behavior are preserved. A fresh actual public snapshot was collected successfully during this update; exact values and UTC timestamp are in `data/github-activity.json`. No scheduled run is claimed merely because the collector ran locally.

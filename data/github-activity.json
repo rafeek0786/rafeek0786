@@ -1,22 +1,71 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-12T17:42:04.464477+00:00",
-  "source": "Public GitHub REST responses and public calendar retrieved during profile verification",
+  "generated_at": "2026-12-12T19:01:26.515239+00:00",
+  "source": "GitHub public REST API and public contribution calendar",
   "owner": "rafeek0786",
   "public_repositories": 7,
   "original_public_repositories": 7,
-  "public_stars": null,
-  "public_forks": null,
-  "language_bytes": {},
-  "primary_language_repositories": {
-    "TypeScript": 1,
-    "Python": 6
+  "public_stars": 0,
+  "public_forks": 0,
+  "language_bytes": {
+    "Python": 600136,
+    "TypeScript": 378050,
+    "CSS": 178545,
+    "JavaScript": 59146,
+    "HTML": 2866
   },
-  "language_basis": "Repository primary-language count from verified public REST snapshot; not code bytes",
   "recent_public_events": {
-    "status": "unavailable; initial public API quota exhausted"
+    "returned": 6,
+    "limit": 100,
+    "earliest_returned": "2026-12-11T14:00:01Z",
+    "latest_returned": "2026-12-12T06:57:55Z",
+    "types": {
+      "PushEvent": 2,
+      "CreateEvent": 4
+    }
   },
-  "workflows": [],
+  "workflows": [
+    {
+      "name": "Functional checks",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "e3712808e06f9346f41c3658b6ef838a01a40034",
+      "html_url": "https://github.com/rafeek0786/ChurnGuard-AI/actions/runs/48927717911",
+      "repository": "ChurnGuard-AI"
+    },
+    {
+      "name": "Functional checks",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "9975b283c95377fa16a2370289368f720ff87512",
+      "html_url": "https://github.com/rafeek0786/AI-Sales-Forecasting/actions/runs/49002915397",
+      "repository": "AI-Sales-Forecasting"
+    },
+    {
+      "name": "Functional checks",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "9349d033abfa13f9916b2552fe70a126f6cca695",
+      "html_url": "https://github.com/rafeek0786/AI-Face-Recognition-Attendance/actions/runs/48940884965",
+      "repository": "AI-Face-Recognition-Attendance"
+    },
+    {
+      "name": "Functional checks",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "fd68990cafb0734b92bb5d22cf2ee25ce25321f4",
+      "html_url": "https://github.com/rafeek0786/Human-Detection-System/actions/runs/48944371264",
+      "repository": "Human-Detection-System"
+    },
+    {
+      "name": "Functional checks",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "1be3d6ff467b9bd3e53ad935014eb5b108a2b022",
+      "html_url": "https://github.com/rafeek0786/AI-Voice-Assistant/actions/runs/49002976545",
+      "repository": "AI-Voice-Assistant"
+    }
+  ],
   "calendar_status": "verified public calendar",
   "calendar": [
     {
@@ -1747,13 +1796,13 @@
     {
       "date": "2026-12-12",
       "level": 4,
-      "count": 27
+      "count": 28
     }
   ],
   "limitations": [
-    "Language counts describe repository primary languages, not proficiency or code volume.",
-    "Only public metadata and publicly visible calendar counts are included.",
-    "Initial detailed-byte and recent-event endpoints unavailable because of public API quota; no values inferred.",
-    "Scheduled refresh uses the standard GitHub Actions token and bounded requests."
+    "Language bytes describe repository contents, not personal proficiency.",
+    "Recent public events are a bounded API sample, not lifetime activity.",
+    "Calendar counts are what GitHub exposes publicly; no private repository details are collected.",
+    "Public snapshot is timestamped and may lag current activity."
   ]
 }

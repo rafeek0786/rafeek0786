@@ -83,47 +83,22 @@ def collect():
  except (OSError,ValueError,KeyError,AssertionError):pass
  return {'schema':1,'generated_at':now.isoformat(),'source':'GitHub public REST API and public contribution calendar','owner':USER,'public_repositories':len(repos),'original_public_repositories':len(original),'public_stars':sum(r['stargazers_count'] for r in repos),'public_forks':sum(r['forks_count'] for r in repos),'language_bytes':dict(sorted(languages.items(),key=lambda item:-item[1])),'recent_public_events':{'returned':len(events),'limit':100,'earliest_returned':min((e['created_at'] for e in events),default=None),'latest_returned':max((e['created_at'] for e in events),default=None),'types':types},'workflows':workflows,'calendar_status':calendar_status,'calendar':calendar,'limitations':['Language bytes describe repository contents, not personal proficiency.','Recent public events are a bounded API sample, not lifetime activity.','Calendar counts are what GitHub exposes publicly; no private repository details are collected.','Public snapshot is timestamped and may lag current activity.']}
 
-def shell(w,h,body,title):
- return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title"><title id="title">{escape(title)}</title><style>text{{font-family:Segoe UI,Arial,sans-serif;fill:#edf3ff}}.sub{{fill:#b4c3db}}.trail{{stroke-dasharray:22 1000;animation:travel 20s linear infinite}}@keyframes travel{{to{{stroke-dashoffset:-1022}}}}@media(prefers-reduced-motion:reduce){{.trail{{animation:none}}}}</style><rect x="1" y="1" width="{w-2}" height="{h-2}" rx="20" fill="#090f1d" stroke="#34405b"/>{body}</svg>'
-def txt(x,y,value,size=22,sub=False):return f'<text x="{x}" y="{y}" font-size="{size}"'+(' class="sub"' if sub else '')+'>'+escape(str(value))+'</text>'
-def render_activity(data,mobile=False):
- w,h=(640,640+max(0,len(data['language_bytes'] or data.get('primary_language_repositories',{}))-2)*38) if mobile else (1120,430);stamp=data['generated_at'][:16].replace('T',' ')+' UTC';b=txt(26,42,'PUBLIC GITHUB / OBSERVED SNAPSHOT',18)+txt(26,76,stamp,17,True)
- metrics=[('PUBLIC REPOSITORIES',data['public_repositories']),('ORIGINAL PUBLIC REPOS',data['original_public_repositories']),('OBSERVED CONTRIBUTIONS',sum(row['count'] for row in data['calendar']) if data['calendar'] else 'Unavailable')]
- for i,(label,value) in enumerate(metrics):
-  x,y=(26,113+i*105) if mobile else (26+i*360,112)
-  b+=f'<rect x="{x}" y="{y}" width="{588 if mobile else 342}" height="90" rx="12" fill="#111c30" stroke="#303e59"/>'+txt(x+18,y+28,label,15,True)+txt(x+18,y+69,value,34)
- y=463 if mobile else 251
- distribution=data['language_bytes'] or data.get('primary_language_repositories',{})
- b+=txt(26,y,'LANGUAGE BYTES' if data['language_bytes'] else 'PRIMARY LANGUAGES / REPOSITORY COUNT',18)
- total=sum(distribution.values());palette=['#53e9f4','#b4a0ff','#f4ca91','#9be8b6','#e6a4d8','#a8bee9'];x=26;barw=w-52
- for i,(language,count) in enumerate(distribution.items()):
-  length=barw*count/total if total else 0
-  b+=f'<rect x="{x:.2f}" y="{y+18}" width="{length:.2f}" height="12" fill="{palette[i%len(palette)]}"/>';x+=length
- for i,(language,count) in enumerate(list(distribution.items())[:6]):
-  xx,yy=(26,y+67+i*38) if mobile else (26+(i%3)*360,y+65+(i//3)*34)
-  b+=f'<circle cx="{xx+5}" cy="{yy-6}" r="5" fill="{palette[i%len(palette)]}"/>'+txt(xx+18,yy,(f'{language} {count/total:.1%}' if data['language_bytes'] else f'{language} {count} '+('repo' if count==1 else 'repos')) if total else language,19,True)
- b+=txt(26,h-48,'Code composition is not personal proficiency.',18,True)+txt(26,h-20,'Source: GitHub REST API · full values in data/github-activity.json',13,True)
- return shell(w,h,b,'Actual public GitHub repository snapshot; '+('language-byte distribution' if data['language_bytes'] else 'primary-language repository counts'))
-def render_calendar(data,mobile=False):
- rows=data['calendar'];w,h=(640,330) if mobile else (1120,265)
- if not rows:return shell(w,h,txt(26,55,'CONTRIBUTION CALENDAR / UNAVAILABLE',23)+txt(26,105,'GitHub calendar could not be verified. No counts were invented.',21,True),'Contribution calendar unavailable')
- first=date.fromisoformat(rows[0]['date']);base=first-timedelta(days=(first.weekday()+1)%7)
- b=txt(26,38,'CONTRIBUTION TRAIL' if mobile else 'CONTRIBUTION TRAIL / '+str(sum(r['count'] for r in rows))+' OBSERVED CONTRIBUTIONS',22 if mobile else 18)+txt(26,76 if mobile else 68,rows[0]['date']+' — '+rows[-1]['date'],18 if mobile else 16,True)
- if mobile:b+=txt(26,120,str(sum(r['count'] for r in rows))+' observed contributions',26)
- palette=['#16223a','#244f65','#267e8d','#3eafb9','#64e8ee'];points=[]
- for row in rows:
-  day=date.fromisoformat(row['date']);delta=(day-base).days;x=28+(delta//7)*(11 if mobile else 19);y=(150 if mobile else 89)+(delta%7)*(14 if mobile else 18)
-  b+=f'<rect x="{x}" y="{y}" width="{8 if mobile else 13}" height="{10 if mobile else 13}" rx="3" fill="{palette[row["level"]]}"><title>{row["date"]}: {row["count"]} contributions</title></rect>'
-  if row['count']>0:points.append((x+(4 if mobile else 6.5),y+(5 if mobile else 6.5)))
- if len(points)>1:
-  path='M'+'L'.join(f'{x},{y}' for x,y in points)
-  b+=f'<path class="trail" d="{path}" fill="none" stroke="#d7c2ff" stroke-width="3" stroke-linecap="round" opacity=".85"/>'
- b+=txt(26,281 if mobile else 244,'Actual active dates · decorative motion' if mobile else 'Snake follows actual active dates; motion is decorative. Reduced-motion fallback included.',18 if mobile else 15,True)
- return shell(w,h,b,'Contribution snake over actual GitHub-visible dates; no invented contributions')
+# Presentation delegates to the approved reference style. Collection, validation,
+# ownership/public-only scope and bounded refresh policy above are unchanged.
+def _reference():
+ import sys
+ directory=str(ROOT/'scripts')
+ if directory not in sys.path:sys.path.insert(0,directory)
+ import reference_style
+ return reference_style
+
+def render_activity(data,mobile=False):return _reference().activity(data,mobile)
+def render_calendar(data,mobile=False):return _reference().calendar(data,mobile)
+
 def write(data):
  (ROOT/'data').mkdir(exist_ok=True);(ROOT/'assets').mkdir(exist_ok=True)
  # Validate before replacing any tracked output. No partial/network failure snapshot.
- outputs={ROOT/'data/github-activity.json':json.dumps(data,indent=2)+'\n',ROOT/'assets/activity.svg':render_activity(data),ROOT/'assets/activity-mobile.svg':render_activity(data,True),ROOT/'assets/contributions.svg':render_calendar(data),ROOT/'assets/contributions-mobile.svg':render_calendar(data,True)}
+ outputs={ROOT/'data/github-activity.json':json.dumps(data,indent=2)+'\n',ROOT/'assets/activity.svg':render_activity(data),ROOT/'assets/activity-mobile.svg':render_activity(data,True),ROOT/'assets/contributions.svg':render_calendar(data),ROOT/'assets/contributions-mobile.svg':render_calendar(data,True),ROOT/'assets/stats-strip.svg':_reference().stats_strip(data),ROOT/'assets/stats-strip-mobile.svg':_reference().stats_strip(data,True)}
  for path,value in outputs.items():
   temporary=path.with_name(path.name+'.tmp');temporary.write_text(value,encoding='utf-8');temporary.replace(path)
 

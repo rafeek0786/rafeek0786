@@ -1,43 +1,28 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" alt="Mohammed Rafeek — RA FEEK | INTELLIGENCE OS. Data Analytics, Artificial Intelligence and Machine Learning." width="100%">
-</picture>
+<div><picture><source media="(max-width: 600px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" alt="Mohammed Rafeek — RAFEEK | INTELLIGENCE OS. Approved blue, cyan and gold reference composition." width="100%"></picture><picture><source media="(max-width: 600px)" srcset="assets/identity-strip-mobile.svg"><img src="assets/identity-strip.svg" alt="Final-year B.Sc. AI and ML; Nehru Arts and Science College, Coimbatore; Data Analytics focus; 2027 career goal." width="100%"></picture><picture><source media="(max-width: 600px)" srcset="assets/stats-strip-mobile.svg"><img src="assets/stats-strip.svg" alt="Six projects, two reported internships, pending credential records and observed public GitHub repositories." width="100%"></picture><picture><source media="(max-width: 600px)" srcset="assets/technical-skills-mobile.svg"><img src="assets/technical-skills.svg" alt="Thirteen equally sized technology cards and truthful capability status bars. Power BI: planned learning." width="100%"></picture></div>
 
-<p align="center"><strong>Final-year B.Sc. Artificial Intelligence &amp; Machine Learning student<br>Aspiring Data Analyst · Practical Software Builder</strong></p>
-<p align="center">Nehru Arts and Science College, Coimbatore</p>
-<p align="center">
-<a href="#selected-projects"><img src="assets/nav-projects.svg" alt="Explore the projects" width="225"></a>
-<a href="https://github.com/rafeek0786"><img src="assets/nav-github.svg" alt="Connect with Mohammed on GitHub" width="225"></a>
-<a href="docs/PORTFOLIO.md"><img src="assets/nav-evidence.svg" alt="Read project evidence and limitations" width="225"></a>
-</p>
-
-<h2>01 / A curious mind. Practical work.</h2>
+<details><summary>About Mohammed Rafeek, practiced skills and project technologies</summary>
+<p><strong>Final-year B.Sc. Artificial Intelligence &amp; Machine Learning student · Nehru Arts and Science College, Coimbatore.</strong></p>
 <p>I’m Mohammed Rafeek, a final-year AI &amp; ML student working toward a career in Data Analytics. I enjoy cleaning and exploring data, finding useful patterns, and turning ideas into practical software.</p>
 <p>My focus is on building a sound foundation, asking better questions and communicating results clearly. I’m developing my technical and communication skills with the goal of beginning a professional IT career in <strong>2027</strong>.</p>
-<p><sub>The portfolio includes AI-assisted implementations. Project technologies are distinguished from my personally practiced skills; their presence is not a claim of independent expertise or production readiness.</sub></p>
+<p>The portfolio includes AI-assisted implementations. Project technologies are distinguished from my personally practiced skills; their presence is not a claim of independent expertise or production readiness.</p>
+<p><strong>Personally practiced:</strong> Python fundamentals, SQL fundamentals, Microsoft Excel, Basic Data Analysis, Data Cleaning, Machine Learning fundamentals and Data Visualization fundamentals.</p>
+<p><strong>Currently learning:</strong> Advanced Python, Advanced SQL, Data Structures and Algorithms, Statistical Analysis and Data Analytics tools. <strong>Power BI is planned learning</strong>, not a practiced skill.</p>
+<p><strong>Project technologies:</strong> Pandas, NumPy, scikit-learn, OpenCV, React, TypeScript, HTML/CSS, FastAPI, Streamlit, SQLite and Git/GitHub. These describe the repositories, not independent expertise. SQL has a database symbol rather than an invented vendor logo.</p>
+</details>
 
-<h2>02 / Skills, with context.</h2>
-<h3>Personally learned &amp; practiced</h3>
+<h2 id="selected-projects"><img src="assets/section-projects.svg" alt="PROJECTS — six genuine project workspaces" width="100%"></h2>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/practiced-skills-mobile.svg">
-  <img src="assets/practiced-skills.svg" alt="Practiced fundamentals: Python, SQL, Excel, basic data analysis, data cleaning, visualization and machine learning." width="100%">
-</picture>
+<p align="center"><a href="#project-churnguard"><img src="assets/projects/nav-churnguard.svg" alt="Navigate to ChurnGuard AI" width="240"></a>
+<a href="#project-marketmind"><img src="assets/projects/nav-marketmind.svg" alt="Navigate to MarketMind AI – Small Business Sales Intelligence Platform" width="240"></a>
+<a href="#project-presence"><img src="assets/projects/nav-presence.svg" alt="Navigate to Presence — AI Face Recognition Attendance System" width="240"></a>
+<a href="#project-vector"><img src="assets/projects/nav-vector.svg" alt="Navigate to Vector Vision — Human Detection System" width="240"></a>
+<a href="#project-jarvis"><img src="assets/projects/nav-jarvis.svg" alt="Navigate to JARVIS — AI Voice Assistant" width="240"></a>
+<a href="#project-recipe"><img src="assets/projects/nav-recipe.svg" alt="Navigate to Recipe Card Finder" width="240"></a>
+</p>
 
-<p><strong>Python fundamentals · SQL fundamentals · Microsoft Excel · Basic Data Analysis · Data Cleaning · Machine Learning fundamentals · Data Visualization fundamentals.</strong></p>
-<h3>Technologies used in my projects</h3>
+<p><strong>ChurnGuard and MarketMind lead the portfolio because they align most closely with my Data Analyst career goal.</strong> Project navigation scrolls to real sections; it is not a simulated tab interface.</p>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/project-technologies-mobile.svg">
-  <img src="assets/project-technologies.svg" alt="Project toolchain: Pandas, NumPy, scikit-learn, OpenCV, React, TypeScript, FastAPI, Streamlit, SQLite, local Qwen and Kokoro." width="100%">
-</picture>
-
-<p>Repository inspection confirms Python, Pandas, NumPy, scikit-learn, OpenCV, React, TypeScript, HTML/CSS, FastAPI, Streamlit and SQLite, alongside Git/GitHub workflows. JARVIS also integrates llama.cpp/Qwen and Kokoro. These are <strong>project technologies</strong>, not proficiency ratings. Classification, forecasting and model evaluation are implemented workflows, not claimed specialisms.</p>
-
-<h2 id="selected-projects">03 / Selected projects.</h2>
-<p><strong>Data first. Decisions second. Software that makes both understandable.</strong><br>ChurnGuard and MarketMind lead the portfolio because they align most closely with my Data Analyst career goal.</p>
-
-<h3>ChurnGuard AI</h3>
+<h3 id="project-churnguard">ChurnGuard AI</h3>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/projects/churnguard-mobile.svg">
@@ -51,6 +36,7 @@
 <p><strong>Implemented:</strong> Exploratory analysis; train/CV model selection and held-out evaluation; risk assessment; advisory retention suggestions; evidence exports.</p>
 
 <p><strong>Project technologies:</strong> Python · Pandas · NumPy · scikit-learn · React/TypeScript · FastAPI</p>
+<p><img src="assets/projects/tech-churnguard.svg" alt="Verified project technology logos for ChurnGuard AI" width="400"></p>
 
 <p><strong>Limits:</strong> Public screenshots use labelled synthetic demonstration data. Scores do not establish calibrated customer risk or realized business impact.</p>
 
@@ -62,11 +48,11 @@
 
 </details>
 
-<p><a href="https://github.com/rafeek0786/ChurnGuard-AI"><strong>Explore the repository →</strong></a> · <a href="https://github.com/rafeek0786/ChurnGuard-AI/blob/main/docs/VERIFICATION.md">Verification &amp; limitations</a></p>
+<p><a href="https://github.com/rafeek0786/ChurnGuard-AI"><img src="assets/button-repository.svg" alt="View ChurnGuard AI repository" width="210"></a> <a href="https://github.com/rafeek0786/ChurnGuard-AI/blob/main/docs/VERIFICATION.md"><img src="assets/button-details.svg" alt="View ChurnGuard AI evidence and limitations" width="180"></a></p>
 
 <hr>
 
-<h3>MarketMind AI – Small Business Sales Intelligence Platform</h3>
+<h3 id="project-marketmind">MarketMind AI – Small Business Sales Intelligence Platform</h3>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/projects/marketmind-mobile.svg">
@@ -80,6 +66,7 @@
 <p><strong>Implemented:</strong> Revenue/product exploration; missing-day policies; native time-series candidates; chronological forecast evaluation; reports and data exports.</p>
 
 <p><strong>Project technologies:</strong> Python · Pandas · NumPy · scikit-learn · React/TypeScript · FastAPI</p>
+<p><img src="assets/projects/tech-marketmind.svg" alt="Verified project technology logos for MarketMind AI – Small Business Sales Intelligence Platform" width="400"></p>
 
 <p><strong>Limits:</strong> Demonstration records are synthetic. Statistical intervals depend on model assumptions and are not guarantees of future revenue.</p>
 
@@ -91,11 +78,11 @@
 
 </details>
 
-<p><a href="https://github.com/rafeek0786/AI-Sales-Forecasting"><strong>Explore the repository →</strong></a> · <a href="https://github.com/rafeek0786/AI-Sales-Forecasting/blob/main/docs/VERIFICATION.md">Verification &amp; limitations</a></p>
+<p><a href="https://github.com/rafeek0786/AI-Sales-Forecasting"><img src="assets/button-repository.svg" alt="View MarketMind AI – Small Business Sales Intelligence Platform repository" width="210"></a> <a href="https://github.com/rafeek0786/AI-Sales-Forecasting/blob/main/docs/VERIFICATION.md"><img src="assets/button-details.svg" alt="View MarketMind AI – Small Business Sales Intelligence Platform evidence and limitations" width="180"></a></p>
 
 <hr>
 
-<h3>Presence — AI Face Recognition Attendance System</h3>
+<h3 id="project-presence">Presence — AI Face Recognition Attendance System</h3>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/projects/presence-mobile.svg">
@@ -109,6 +96,7 @@
 <p><strong>Implemented:</strong> Consent-based registration; local face matching; duplicate-attendance safeguards; calendar/history filters; exports.</p>
 
 <p><strong>Project technologies:</strong> Python · OpenCV Haar/LBPH · SQLite · React/TypeScript · FastAPI</p>
+<p><img src="assets/projects/tech-presence.svg" alt="Verified project technology logos for Presence — AI Face Recognition Attendance System" width="400"></p>
 
 <p><strong>Limits:</strong> Demo Mode is synthetic, not a recognition accuracy test. Physical-camera accuracy remains unvalidated; there is no liveness/anti-spoofing defense.</p>
 
@@ -120,11 +108,11 @@
 
 </details>
 
-<p><a href="https://github.com/rafeek0786/AI-Face-Recognition-Attendance"><strong>Explore the repository →</strong></a> · <a href="https://github.com/rafeek0786/AI-Face-Recognition-Attendance/blob/main/docs/VERIFICATION.md">Verification &amp; limitations</a></p>
+<p><a href="https://github.com/rafeek0786/AI-Face-Recognition-Attendance"><img src="assets/button-repository.svg" alt="View Presence — AI Face Recognition Attendance System repository" width="210"></a> <a href="https://github.com/rafeek0786/AI-Face-Recognition-Attendance/blob/main/docs/VERIFICATION.md"><img src="assets/button-details.svg" alt="View Presence — AI Face Recognition Attendance System evidence and limitations" width="180"></a></p>
 
 <hr>
 
-<h3>Vector Vision — Human Detection System</h3>
+<h3 id="project-vector">Vector Vision — Human Detection System</h3>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/projects/vector-mobile.svg">
@@ -138,6 +126,7 @@
 <p><strong>Implemented:</strong> Bounded image/video/webcam processing; annotated output; per-frame detection counts; local CPU inference.</p>
 
 <p><strong>Project technologies:</strong> Python · OpenCV HOG/linear SVM · React/TypeScript · FastAPI</p>
+<p><img src="assets/projects/tech-vector.svg" alt="Verified project technology logos for Vector Vision — Human Detection System" width="400"></p>
 
 <p><strong>Limits:</strong> Counts are detections per frame, not unique people. HOG can miss or falsely detect pedestrians. The public negative-geometry demo does not establish human-detection accuracy.</p>
 
@@ -149,11 +138,11 @@
 
 </details>
 
-<p><a href="https://github.com/rafeek0786/Human-Detection-System"><strong>Explore the repository →</strong></a> · <a href="https://github.com/rafeek0786/Human-Detection-System/blob/main/docs/VERIFICATION.md">Verification &amp; limitations</a></p>
+<p><a href="https://github.com/rafeek0786/Human-Detection-System"><img src="assets/button-repository.svg" alt="View Vector Vision — Human Detection System repository" width="210"></a> <a href="https://github.com/rafeek0786/Human-Detection-System/blob/main/docs/VERIFICATION.md"><img src="assets/button-details.svg" alt="View Vector Vision — Human Detection System evidence and limitations" width="180"></a></p>
 
 <hr>
 
-<h3>JARVIS — AI Voice Assistant</h3>
+<h3 id="project-jarvis">JARVIS — AI Voice Assistant</h3>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/projects/jarvis-mobile.svg">
@@ -167,6 +156,7 @@
 <p><strong>Implemented:</strong> Actual local-model answers and follow-up context; audible British-voice sample; timestamped system telemetry; supported application/search plans with separate confirmation.</p>
 
 <p><strong>Project technologies:</strong> Python · Qwen/llama.cpp · Kokoro ONNX · PocketSphinx · React/TypeScript · FastAPI</p>
+<p><img src="assets/projects/tech-jarvis.svg" alt="Verified project technology logos for JARVIS — AI Voice Assistant" width="400"></p>
 
 <p><strong>Limits:</strong> Physical microphone wake-word recognition is unresolved and deferred. Live verbal actions remain unverified. Small-model answers can be wrong; this is not an autonomous assistant.</p>
 
@@ -178,11 +168,11 @@
 
 </details>
 
-<p><a href="https://github.com/rafeek0786/AI-Voice-Assistant"><strong>Explore the repository →</strong></a> · <a href="https://github.com/rafeek0786/AI-Voice-Assistant/blob/main/docs/VERIFICATION.md">Verification &amp; limitations</a></p>
+<p><a href="https://github.com/rafeek0786/AI-Voice-Assistant"><img src="assets/button-repository.svg" alt="View JARVIS — AI Voice Assistant repository" width="210"></a> <a href="https://github.com/rafeek0786/AI-Voice-Assistant/blob/main/docs/VERIFICATION.md"><img src="assets/button-details.svg" alt="View JARVIS — AI Voice Assistant evidence and limitations" width="180"></a></p>
 
 <hr>
 
-<h3>Recipe Card Finder</h3>
+<h3 id="project-recipe">Recipe Card Finder</h3>
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/projects/recipe-mobile.svg">
@@ -196,44 +186,30 @@
 <p><strong>Implemented:</strong> Source-reviewed recipe CRUD; ingredient/step retrieval; basic spelling/synonym matching; image/video attachment code.</p>
 
 <p><strong>Project technologies:</strong> Python · Streamlit · SQLite · JSON · difflib / rule-based matching</p>
+<p><img src="assets/projects/tech-recipe.svg" alt="Verified project technology logos for Recipe Card Finder" width="400"></p>
 
 <p><strong>Limits:</strong> Source inspection only in this profile pass: no new runtime audit or screenshot is claimed. Suggestions are rule-based, not an LLM. Legacy local authentication needs a separate security review before public deployment.</p>
 
-<p><a href="https://github.com/rafeek0786/recipe-card-finder"><strong>Explore the repository →</strong></a></p>
+<p><a href="https://github.com/rafeek0786/recipe-card-finder"><img src="assets/button-repository.svg" alt="View Recipe Card Finder repository" width="210"></a></p>
 
 <hr>
 
-<h2>04 / Internship experience.</h2>
-<p>Two learning experiences alongside my academic studies.</p>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/experience-mobile.svg">
-  <img src="assets/experience.svg" alt="NoviTech R&amp;D, Coimbatore: one-month internship. Infosys Springboard: two-month virtual internship." width="100%">
-</picture>
 
+<picture><source media="(max-width: 600px)" srcset="assets/milestones-mobile.svg"><img src="assets/milestones.svg" alt="Reported internships at NoviTech R and D and Infosys Springboard, pending Python and SQL credential records, and truthful learning milestones." width="100%"></picture>
+
+<details><summary>Experience, credentials and roadmap details</summary>
 <ul><li><strong>NoviTech R&amp;D, Coimbatore</strong> — One-month internship.</li><li><strong>Infosys Springboard</strong> — Two-month virtual internship.</li></ul>
+<p>Dates, duties and unsupported achievements are not invented. Python Basic and SQL Basic credential records have not been supplied or verified. Their cards show <strong>Record pending</strong>; no issuer, certificate ID, verification link or issued credential is claimed.</p>
+<ul><li><strong>Studying:</strong> AI &amp; ML foundations in the final year of the degree.</li><li><strong>Practiced:</strong> Python and SQL fundamentals and Microsoft Excel.</li><li><strong>Learning:</strong> analytics, statistics and DSA; Power BI is planned.</li><li><strong>Future goal:</strong> professional IT career in 2027. Placement preparation is planned.</li></ul>
+</details>
 
-<h2>05 / Learning in progress.</h2>
+<picture><source media="(max-width: 600px)" srcset="assets/contributions-mobile.svg"><img src="assets/contributions.svg" alt="Genuine green GitHub contribution heatmap and observed repository statistics. Contributions are not commit counts." width="100%"></picture>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/current-learning-mobile.svg">
-  <img src="assets/current-learning.svg" alt="Currently learning Advanced Python, Advanced SQL, Data Structures and Algorithms, Statistical Analysis and Data Analytics tools." width="100%">
-</picture>
+<p><sub>Source dates appear in the graphic. Only publicly observed data is shown; no branch count or skill score is inferred.</sub></p>
 
-<p><strong>Current learning:</strong> Advanced Python, Advanced SQL, Data Structures and Algorithms, Statistical Analysis and Data Analytics tools.</p>
-<p>Learning is ongoing. Certificate cards will be added when their source records can be verified; no issuer, credential ID or verification link has been invented.</p>
-
-<h2>06 / Developer intelligence.</h2>
-<p>A timestamped view of public GitHub information, not a skill score or a manufactured activity chart.</p>
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/activity-mobile.svg">
-  <img src="assets/activity.svg" alt="Actual public repository snapshot. Primary-language distribution describes repositories, not personal proficiency." width="100%">
-</picture>
-
-<picture><source media="(max-width: 600px)" srcset="assets/contributions-mobile.svg"><img src="assets/contributions.svg" alt="Animated contribution snake over verified public calendar observations. A static reduced-motion fallback is included." width="100%"></picture>
-<p>The initial calendar contains <strong>259 observed contributions across 346 daily observations, 1 January–12 December 2026</strong>. The animation follows actual active dates and is decorative. This is a timestamped public-calendar snapshot, not a live or lifetime total.</p>
-<p><a href="data/github-activity.json">Inspect the source snapshot</a> · <a href="https://github.com/rafeek0786?tab=overview">Native GitHub contribution activity</a> · <a href="docs/ACTIVITY.md">Collection scope &amp; refresh policy</a></p>
+<details><summary>GitHub data sources, language distribution and real workflow status</summary><picture><source media="(max-width: 600px)" srcset="assets/activity-mobile.svg"><img src="assets/activity.svg" alt="Observed GitHub repository statistics and language distribution, not personal proficiency." width="100%"></picture>
+<p><a href="data/github-activity.json">Inspect the source snapshot</a> · <a href="https://github.com/rafeek0786?tab=overview">Native GitHub activity</a> · <a href="docs/ACTIVITY.md">Collection and refresh policy</a></p>
 <details><summary>Real application workflow status</summary>
 <p>These badges come from the repositories’ actual GitHub Actions workflows. A green software check is not a claim of model accuracy or physical-device validation.</p>
 <ul>
@@ -248,22 +224,9 @@
 
 <li><a href="https://github.com/rafeek0786/AI-Voice-Assistant/actions/workflows/tests.yml">JARVIS — AI Voice Assistant</a><br><img src="https://github.com/rafeek0786/AI-Voice-Assistant/actions/workflows/tests.yml/badge.svg?branch=main" alt="Actual workflow status for JARVIS — AI Voice Assistant"></li>
 
-</ul></details>
+</ul></details></details>
 
-<h2>07 / The direction is clear.</h2>
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/roadmap-mobile.svg">
-  <img src="assets/roadmap.svg" alt="In-progress academic foundation, ongoing data projects, deeper Python/SQL/statistics learning, and a professional IT career goal for 2027." width="100%">
-</picture>
-
-<ul><li><strong>In progress:</strong> final-year B.Sc. AI &amp; ML and Data Analytics foundations.</li><li><strong>Ongoing practice:</strong> practical software projects, data exploration and clear technical communication.</li><li><strong>Currently learning:</strong> deeper Python, SQL, statistics and problem-solving.</li><li><strong>Future goal:</strong> begin a professional IT career in 2027.</li></ul>
-
-<h2>08 / Explore &amp; connect.</h2>
-<p>I’m building toward a Data Analyst role and value opportunities to learn, explain my work and solve useful problems. Explore the code, read the limitations and follow the work as it develops.</p>
-<p><a href="https://github.com/rafeek0786"><img src="assets/nav-github.svg" alt="Visit Mohammed Rafeek on GitHub" width="245"></a> <a href="docs/PORTFOLIO.md"><img src="assets/nav-evidence.svg" alt="Open the project evidence guide" width="245"></a></p>
-
-<h3>Local runbook</h3>
+<p><a href="https://github.com/rafeek0786"><img src="assets/nav-github.svg" alt="Visit Mohammed Rafeek on GitHub" width="240"></a> <a href="docs/PORTFOLIO.md"><img src="assets/nav-evidence.svg" alt="Read project evidence and limitations" width="240"></a></p>
 
 <details>
 <summary>My Local Startup Commands</summary>
@@ -337,9 +300,6 @@
 
 </details>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/footer-mobile.svg">
-  <img src="assets/footer.svg" alt="Mohammed Rafeek — Data, Intelligence, Innovation. Keep learning. Build with purpose." width="100%">
-</picture>
+<picture><source media="(max-width: 600px)" srcset="assets/footer-mobile.svg"><img src="assets/footer.svg" alt="Build • Analyze • Automate • Solve. Turning ideas into practical, data-driven solutions." width="100%"></picture>
 
-<p align="center"><sub>Original MR identity artwork · Genuine application screenshots · Source-labelled evidence · No proficiency scores</sub></p>
+<p align="center"><strong>Build • Analyze • Automate • Solve</strong><br><em>Turning ideas into practical, data-driven solutions.</em></p>

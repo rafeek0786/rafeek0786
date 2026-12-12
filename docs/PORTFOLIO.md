@@ -38,3 +38,8 @@ GitHub's pin layout is a separate account setting. This profile update does not 
 ## Licensing
 
 Original profile artwork and source use this repository's MIT license. Screenshots retain their source-repository notices. GitHub data is attributed to its public endpoints. No third-party template or proprietary brand font is bundled.
+
+
+## Current approved appearance
+
+The current reference replaces the earlier cyan/ultraviolet concept with the specified blue/cyan/metallic-gold dashboard composition. [Reference comparison](REFERENCE_COMPARISON.md) identifies matched components and remaining differences; [brand notices](BRAND_NOTICES.md) records icon/map sources. Power BI is confirmed as planned learning. The underlying project prose, genuine screenshots and local startup section remain unchanged.

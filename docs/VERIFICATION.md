@@ -1,21 +1,19 @@
-# Profile verification — 12 December 2026
+# Reference recreation verification — 13 December 2026
 
-This update changes only the profile repository. Existing Git history and the exact collapsed local startup instructions are preserved. No application repository, UI, dependency, model, account, biometric data or runtime was changed.
+This update changes only the profile repository. It does not modify any of the six application repositories or INFRIX AI. No dependencies, models, passwords, runtime data or application features are changed.
 
-## Evidence and accuracy
+## Passed before publication
 
-- Identity, college, practiced fundamentals, current learning, internship organizations/durations and 2027 goal were supplied by Mohammed Rafeek.
-- Unsupported internship dates/duties, certificate records, issuers and LinkedIn/contact links are omitted.
-- Six source-reviewed project descriptions distinguish implementation from empirical validation. JARVIS's unresolved physical microphone wake-word issue remains explicit.
-- Five copied actual screenshots match their source SHA-256. Recipe artwork is an illustration; no unavailable screenshot is fabricated.
-- Seven public repositories, primary-language counts and 259 contributions over 346 observed calendar days come from captured public GitHub responses. Detailed byte/event fields are unavailable in the initial quota-limited snapshot; no values were invented.
+- **25 standard-library tests passed**: existing 16 parser/public-data/security regressions plus nine reference-style checks. These cover equal dimensions for all 13 desktop/mobile technology cards, Power BI planned status, no displayed proficiency percentages, pending credentials, exact palette, preserved project prose/navigation, five original screenshot hashes/disclosures, exact footer wording and honest missing metrics.
+- Profile validation passed: six repositories, preserved startup SHA-256, UTF-8 and local/HTML links, **70 safe SVG files**, pinned vendor hashes, preserved project paragraph hashes, frozen collection-function hashes and actual-data schema. SVG/image assets total about **2.2 MiB**. Six sampled text foreground/background pairs passed AA, minimum **5.19:1**; this is not full accessibility certification. All **23** public README links returned HTTP 200.
+- Actual GitHub-sanitized Markdown HTML was rendered before local preview. Five layouts passed: 1440px dark/light, 390px, 320px and 720px reflow. No horizontal overflow, no broken local images, no script/page errors and no text bounding-box escape. About and local-startup disclosures are keyboard accessible; six project navigation anchors exist.
+- Direct same-width comparison with the supplied reference was captured. [Comparison notes](REFERENCE_COMPARISON.md) explicitly document visual/artwork and platform differences; no exact-match percentage is claimed.
+- Existing public collection logic is unchanged by source hash. A real fresh public metadata/calendar collection completed successfully; exact values, source labels and UTC timestamp are saved. The scheduled workflow is preserved and commits only validated generated profile data/artwork.
 
-## Executed checks
+## Accuracy and preservation
 
-- Profile validator passed: six linked projects, exact preserved startup-section SHA-256, UTF-8, local/HTML links, 34 safe SVGs, five genuine screenshot hashes and source schema. Total artwork/screenshots approximately 1.6 MiB. **16 standard-library parser/render/security regressions passed.**
-- Supported-HTML local preview passed at 1440px dark/light, 390px, 320px and 720px reflow: zero horizontal overflow, no broken local images, 16px body text, correct narrow hero asset, keyboard link focus and collapsed runbook toggle. All SVG text bounding boxes stay within their viewBoxes. Nine sampled foreground/background text pairs passed AA (minimum 5.19:1); this is not comprehensive WCAG certification. Actual orbital animation and reduced-motion disabling were verified in Chromium. All 23 unique public project/contact/workflow/badge links returned HTTP 200.
-- GitHub’s unauthenticated REST quota prevented full remote Markdown rendering before publication. A supported-HTML local preview was used, rather than falsely claiming exact GitHub rendering. Actual hosted rendering, exact commit/tree and workflow results are verified separately after the secure publisher runs. No publication or CI pass is claimed before observation.
+All original project descriptions and limitations are retained. Five genuine screenshots remain byte-identical, with the same expandable controls. ChurnGuard and the exact MarketMind title retain leading placement. JARVIS's physical microphone wake-word issue remains unresolved and visible. The complete collapsed Windows startup section is unchanged. Certificate records, issuers and dates are not invented. No fake proficiency, branch count, business impact or application result is used.
 
-## Limits
+## Publication and hosted checks
 
-No production accessibility certification or independent proof of the owner's personal proficiency is claimed. SVG animation/rendering depends on GitHub/browser support. The scheduled refresh is configured, not claimed as already run. Account-level pins and LinkedIn are not modified. Hardware/application tests were not rerun during a profile-only change.
+Only the reviewed profile commit is queued through the existing secure, history-preserving publisher. Remote commit, inventory, hosted desktop/mobile rendering and actual CI result are checked separately after publication. Those results are not preclaimed here. No application test/build rerun is presented as part of this profile-only change.
