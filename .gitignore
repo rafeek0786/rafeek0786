@@ -1,0 +1,12 @@
+.env
+.env.*
+*.log
+*.db
+*.sqlite*
+*.wav
+*.bin
+*.onnx
+__pycache__/
+.venv/
+node_modules/
+private/
