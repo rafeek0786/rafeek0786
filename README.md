@@ -12,52 +12,72 @@
 <details>
 <summary>My Local Startup Commands</summary>
 
-**Machine-specific — Mohammed Rafeek’s Windows computer only.** These commands use existing project folders, private Python environments and built frontends. They do not install dependencies. Other users should use each repository’s general installation instructions. Start one application per terminal and avoid duplicate instances.
+**Machine-specific — Mohammed Rafeek’s Windows computer only.** The project folders and private Python environments already exist. These commands start the applications; they do not install anything. Start each application in its own terminal.
 
 ### ChurnGuard-AI
 
-```powershell
-Set-Location -LiteralPath "$env:USERPROFILE\OneDrive\Desktop\projects\ChurnGuard-AI"
-& "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\ChurnGuard-AI\Scripts\python.exe" scripts/start.py
-```
+1. In VS Code, choose **File → Open Folder…** and open **Desktop → projects → ChurnGuard-AI**.
+2. Choose **Terminal → New Terminal**. Use a **PowerShell** terminal.
+3. Copy this single command, paste it into the terminal, and press **Enter**:
 
-Browser: http://127.0.0.1:8601. Stop: **Ctrl+C** in that terminal.
+   ```powershell
+   & "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\ChurnGuard-AI\Scripts\python.exe" scripts/start.py
+   ```
+
+4. Open **http://127.0.0.1:8601** in your browser.
+5. To stop the application, click the same terminal and press **Ctrl+C**.
 
 ### AI-Sales-Forecasting
 
-```powershell
-Set-Location -LiteralPath "$env:USERPROFILE\OneDrive\Desktop\projects\AI-Sales-Forecasting"
-& "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\AI-Sales-Forecasting\Scripts\python.exe" scripts/start.py
-```
+1. In VS Code, choose **File → Open Folder…** and open **Desktop → projects → AI-Sales-Forecasting**.
+2. Choose **Terminal → New Terminal**. Use a **PowerShell** terminal.
+3. Copy this single command, paste it into the terminal, and press **Enter**:
 
-Browser: http://127.0.0.1:8602. Stop: **Ctrl+C** in that terminal.
+   ```powershell
+   & "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\AI-Sales-Forecasting\Scripts\python.exe" scripts/start.py
+   ```
+
+4. Open **http://127.0.0.1:8602** in your browser.
+5. To stop the application, click the same terminal and press **Ctrl+C**.
 
 ### AI-Face-Recognition-Attendance
 
-```powershell
-Set-Location -LiteralPath "$env:USERPROFILE\OneDrive\Desktop\projects\AI-Face-Recognition-Attendance"
-& "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\AI-Face-Recognition-Attendance\Scripts\python.exe" scripts/start.py
-```
+1. In VS Code, choose **File → Open Folder…** and open **Desktop → projects → AI-Face-Recognition-Attendance**.
+2. Choose **Terminal → New Terminal**. Use a **PowerShell** terminal.
+3. Copy this single command, paste it into the terminal, and press **Enter**:
 
-Browser: http://127.0.0.1:8603. Stop: **Ctrl+C** in that terminal.
+   ```powershell
+   & "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\AI-Face-Recognition-Attendance\Scripts\python.exe" scripts/start.py
+   ```
+
+4. Open **http://127.0.0.1:8603** in your browser.
+5. To stop the application, click the same terminal and press **Ctrl+C**.
 
 ### Human-Detection-System
 
-```powershell
-Set-Location -LiteralPath "$env:USERPROFILE\OneDrive\Desktop\projects\Human-Detection-System"
-& "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\Human-Detection-System\Scripts\python.exe" scripts/start.py
-```
+1. In VS Code, choose **File → Open Folder…** and open **Desktop → projects → Human-Detection-System**.
+2. Choose **Terminal → New Terminal**. Use a **PowerShell** terminal.
+3. Copy this single command, paste it into the terminal, and press **Enter**:
 
-Browser: http://127.0.0.1:8604. Stop: **Ctrl+C** in that terminal.
+   ```powershell
+   & "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\Human-Detection-System\Scripts\python.exe" scripts/start.py
+   ```
+
+4. Open **http://127.0.0.1:8604** in your browser.
+5. To stop the application, click the same terminal and press **Ctrl+C**.
 
 ### AI-Voice-Assistant
 
-```powershell
-Set-Location -LiteralPath "$env:USERPROFILE\OneDrive\Desktop\projects\AI-Voice-Assistant"
-& "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\AI-Voice-Assistant\Scripts\python.exe" scripts/start.py
-```
+1. In VS Code, choose **File → Open Folder…** and open **Desktop → projects → AI-Voice-Assistant**.
+2. Choose **Terminal → New Terminal**. Use a **PowerShell** terminal.
+3. Copy this single command, paste it into the terminal, and press **Enter**:
 
-Browser: http://127.0.0.1:8605. Stop: **Ctrl+C** in that terminal.
+   ```powershell
+   & "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\AI-Voice-Assistant\Scripts\python.exe" scripts/start.py
+   ```
+
+4. Open **http://127.0.0.1:8605** in your browser.
+5. To stop the application, click the same terminal and press **Ctrl+C**.
 
 </details>
 
