@@ -27,7 +27,7 @@
 4. Open **http://127.0.0.1:8601** in your browser.
 5. To stop the application, click the same terminal and press **Ctrl+C**.
 
-### AI-Sales-Forecasting
+### MarketMind AI – Small Business Sales Intelligence Platform
 
 1. In VS Code, choose **File → Open Folder…** and open **Desktop → projects → AI-Sales-Forecasting**.
 2. Choose **Terminal → New Terminal**. Use a **PowerShell** terminal.
@@ -112,7 +112,7 @@ I’m developing my skills toward a Data Analyst role, with an interest in trust
 <p><a href="https://github.com/rafeek0786/ChurnGuard-AI">Repository →</a> · <a href="https://github.com/rafeek0786/ChurnGuard-AI/blob/main/docs/VERIFICATION.md">Verification</a></p>
 </td>
 <td width="50%" valign="top">
-<h3>02 · AI Sales Forecasting</h3>
+<h3>02 · MarketMind AI – Small Business Sales Intelligence Platform</h3>
 <a href="https://github.com/rafeek0786/AI-Sales-Forecasting"><img src="https://raw.githubusercontent.com/rafeek0786/AI-Sales-Forecasting/main/docs/screenshots/premium-forecast-desktop.png" alt="Actual midnight-blue and amber forecasting workspace with labelled synthetic records" width="100%" /></a>
 <p><strong>Financial intelligence · Midnight blue & amber</strong></p>
 <p>Time-aware sales exploration, chronological model selection, supported forecast intervals, missing-day policies and filtered reports.</p>
@@ -140,7 +140,7 @@ I’m developing my skills toward a Data Analyst role, with an interest in trust
 <h3>05 · JARVIS AI</h3>
 <a href="https://github.com/rafeek0786/AI-Voice-Assistant"><img src="https://raw.githubusercontent.com/rafeek0786/AI-Voice-Assistant/main/docs/screenshots/premium-idle-desktop.png" alt="Actual cosmic-magenta JARVIS interface with microphone off and no fabricated audio activity" width="100%" /></a>
 <p><strong>Local personal assistant · Cosmic magenta</strong></p>
-<p>Verified offline British speech, audio-reactive core, grounded local answers, consented hands-free routes and separately confirmed Windows actions. Physical microphone/action effects and actual optional Ollama inference remain unverified.</p>
+<p>Verified local Qwen conversation, audible British speech, an audio-reactive core, grounded device answers and separately confirmed Windows action plans. Microphone wake-word recognition is unresolved and deferred; physical voice-controlled actions remain unverified.</p>
 <p><a href="https://github.com/rafeek0786/AI-Voice-Assistant">Repository →</a> · <a href="https://github.com/rafeek0786/AI-Voice-Assistant/blob/main/docs/VERIFICATION.md">Verification</a></p>
 </td>
 <td width="50%" valign="top">
@@ -158,10 +158,10 @@ I’m developing my skills toward a Data Analyst role, with an interest in trust
 | Workspace | Python tests | Frontend tests | Release CI |
 |---|---:|---:|---|
 | ChurnGuard AI | 41 | 5 | [Passed run](https://github.com/rafeek0786/ChurnGuard-AI/actions/runs/48927717911) |
-| AI Sales Forecasting | 42 | 8 | [Passed run](https://github.com/rafeek0786/AI-Sales-Forecasting/actions/runs/48932030714) |
+| MarketMind AI – Small Business Sales Intelligence Platform | 70 | 9 | [Latest CI](https://github.com/rafeek0786/AI-Sales-Forecasting/actions) |
 | Presence Attendance | 40 | 8 | [Passed run](https://github.com/rafeek0786/AI-Face-Recognition-Attendance/actions/runs/48940884965) |
 | Human Detection | 21 | 7 | [Passed run](https://github.com/rafeek0786/Human-Detection-System/actions/runs/48944371264) |
-| JARVIS | 117 | 9 | [Passed run](https://github.com/rafeek0786/AI-Voice-Assistant/actions/runs/48948119051) |
+| JARVIS | 195 | 18 | [Latest CI](https://github.com/rafeek0786/AI-Voice-Assistant/actions) |
 
 These are recorded release checks, not accuracy or production-readiness claims. Backend/frontend tests, TypeScript, production builds and relevant browser workflows passed. Hardware-dependent limits and demonstration sources are documented in each repository. Screenshots above are genuine running interfaces.
 
