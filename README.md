@@ -9,6 +9,58 @@
   <a href="docs/PORTFOLIO.md">Project & verification guide</a>
 </p>
 
+<details>
+<summary>My Local Startup Commands</summary>
+
+**Machine-specific — Mohammed Rafeek’s Windows computer only.** These commands use existing project folders, private Python environments and built frontends. They do not install dependencies. Other users should use each repository’s general installation instructions. Start one application per terminal and avoid duplicate instances.
+
+### ChurnGuard-AI
+
+```powershell
+Set-Location -LiteralPath "$env:USERPROFILE\OneDrive\Desktop\projects\ChurnGuard-AI"
+& "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\ChurnGuard-AI\Scripts\python.exe" scripts/start.py
+```
+
+Browser: http://127.0.0.1:8601. Stop: **Ctrl+C** in that terminal.
+
+### AI-Sales-Forecasting
+
+```powershell
+Set-Location -LiteralPath "$env:USERPROFILE\OneDrive\Desktop\projects\AI-Sales-Forecasting"
+& "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\AI-Sales-Forecasting\Scripts\python.exe" scripts/start.py
+```
+
+Browser: http://127.0.0.1:8602. Stop: **Ctrl+C** in that terminal.
+
+### AI-Face-Recognition-Attendance
+
+```powershell
+Set-Location -LiteralPath "$env:USERPROFILE\OneDrive\Desktop\projects\AI-Face-Recognition-Attendance"
+& "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\AI-Face-Recognition-Attendance\Scripts\python.exe" scripts/start.py
+```
+
+Browser: http://127.0.0.1:8603. Stop: **Ctrl+C** in that terminal.
+
+### Human-Detection-System
+
+```powershell
+Set-Location -LiteralPath "$env:USERPROFILE\OneDrive\Desktop\projects\Human-Detection-System"
+& "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\Human-Detection-System\Scripts\python.exe" scripts/start.py
+```
+
+Browser: http://127.0.0.1:8604. Stop: **Ctrl+C** in that terminal.
+
+### AI-Voice-Assistant
+
+```powershell
+Set-Location -LiteralPath "$env:USERPROFILE\OneDrive\Desktop\projects\AI-Voice-Assistant"
+& "$env:USERPROFILE\Documents\PortfolioRebuild-Private\envs\AI-Voice-Assistant\Scripts\python.exe" scripts/start.py
+```
+
+Browser: http://127.0.0.1:8605. Stop: **Ctrl+C** in that terminal.
+
+</details>
+
 ## Hi, I’m Mohammed Rafeek
 
 I build practical applications that connect data, machine learning and usable interfaces. My portfolio spans customer analytics, sales forecasting, consent-based attendance, computer vision and local voice assistance.
