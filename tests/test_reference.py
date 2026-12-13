@@ -19,19 +19,19 @@ class ReferenceTests(unittest.TestCase):
   displayed=' '.join(''.join(node.itertext()) for node in ET.fromstring(svg).findall('.//s:text',NS))
   self.assertIsNone(re.search(r'\d+(?:\.\d+)?%',displayed))
   for status in ('Practicing','Fundamentals','Project tech'):self.assertIn(status,svg)
- def test_credentials_are_visibly_pending(self):
+ def test_learning_never_claims_unverified_credentials(self):
   tree=ET.parse(ROOT/'assets/milestones.svg');text=' '.join(tree.getroot().itertext())
-  self.assertEqual(text.count('Record pending'),2);self.assertIn('No verified credentials claimed',text)
-  summary=art.stats_strip({'public_repositories':7});self.assertIn('Pending',summary);self.assertNotIn('2 Certifications',summary)
+  self.assertNotIn('Record pending',text);self.assertIn('Python practice',text);self.assertIn('Continuous Learning',text)
+  summary=art.stats_strip({'public_repositories':7});self.assertIn('Learning',summary);self.assertNotIn('Pending',summary);self.assertNotIn('2 Certifications',summary)
  def test_reference_palette_is_preserved(self):
   self.assertEqual((art.BG,art.PANEL,art.CYAN,art.BLUE,art.GOLD),('#030B16','#07192B','#00D9FF','#008CFF','#FFC928'))
  def test_project_prose_preserved_and_navigation_is_real(self):
   source=(ROOT/'README.md').read_text(encoding='utf-8');paragraphs={hashlib.sha256(p.encode()).hexdigest() for p in re.findall(r'<p>.*?</p>',source,re.S)}
   expected=set(json.loads((ROOT/'data/project-prose.sha256.json').read_text(encoding='utf-8')));self.assertTrue(expected.issubset(paragraphs))
   for row in art.PROJECTS:self.assertIn(f'id="project-{row[0]}"',source);self.assertIn(f'href="#project-{row[0]}"',source)
- def test_five_genuine_screenshots_remain_expandable(self):
-  source=(ROOT/'README.md').read_text(encoding='utf-8');self.assertEqual(source.count('View the genuine application screenshot'),5)
-  records=json.loads((ROOT/'data/screenshot-provenance.json').read_text(encoding='utf-8'));self.assertEqual(len(records),5)
+ def test_six_genuine_screenshots_remain_expandable(self):
+  source=(ROOT/'README.md').read_text(encoding='utf-8');self.assertEqual(source.count('View the genuine application screenshot'),6)
+  records=json.loads((ROOT/'data/screenshot-provenance.json').read_text(encoding='utf-8'));self.assertEqual(len(records),6)
   for record in records:self.assertEqual(hashlib.sha256((ROOT/record['file']).read_bytes()).hexdigest(),record['sha256'])
  def test_footer_exact_words_and_wave_artwork(self):
   source=(ROOT/'README.md').read_text(encoding='utf-8');self.assertIn('Build • Analyze • Automate • Solve',source);self.assertIn('Turning ideas into practical, data-driven solutions.',source)
@@ -40,4 +40,18 @@ class ReferenceTests(unittest.TestCase):
  def test_unavailable_metrics_do_not_become_fabricated_branches(self):
   data={'calendar':None,'public_repositories':7,'language_bytes':{},'primary_language_repositories':{}}
   self.assertIn('Unavailable',art.activity(data));self.assertIn('UNAVAILABLE',art.calendar(data));self.assertNotIn('2 Branches',art.calendar(data))
+ def test_professional_headline_and_honest_learning(self):
+  headline='Aspiring AI/ML Engineer | Data Analyst | B.Sc. AIML Student'
+  self.assertIn(headline,(ROOT/'README.md').read_text(encoding='utf-8'))
+  for name in ('hero.svg','hero-mobile.svg'):
+   self.assertIn(headline,' '.join(ET.parse(ROOT/'assets'/name).getroot().itertext()))
+  for name in ('milestones.svg','milestones-mobile.svg'):
+   text=' '.join(ET.parse(ROOT/'assets'/name).getroot().itertext())
+   self.assertNotIn('Python Basic',text);self.assertNotIn('SQL Basic',text)
+   self.assertIn('Power BI',text);self.assertIn('2027',text)
+ def test_approved_primitive_artwork_remains_locked(self):
+  def node(e):
+   return [e.tag,sorted(e.attrib.items()),e.text if e.tag.endswith('}style') else None,[node(c) for c in e if c.tag.rsplit('}',1)[-1] not in {'text','tspan','title','desc'}]]
+  for name,digest in json.loads((ROOT/'data/visual-lock.sha256.json').read_text()).items():
+   self.assertEqual(hashlib.sha256(json.dumps(node(ET.parse(ROOT/name).getroot()),sort_keys=True).encode()).hexdigest(),digest,name)
 if __name__=='__main__':unittest.main()

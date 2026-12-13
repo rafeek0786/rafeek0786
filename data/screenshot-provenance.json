@@ -33,5 +33,12 @@
     "source_repository": "https://github.com/rafeek0786/AI-Voice-Assistant",
     "capture": "Existing genuine published application screenshot; synthetic/demo source labels preserved.",
     "display_title": "JARVIS \u2014 AI Voice Assistant"
+  },
+  {
+    "file": "docs/screenshots/recipe.jpg",
+    "source_repository": "https://github.com/rafeek0786/recipe-card-finder",
+    "source_file": "docs/screenshots/recipes.jpg",
+    "sha256": "a94dfdfdbe96c8ce6501e4530b230625ae494bea31d9f7231c39892022fd1adb",
+    "context": "Actual unchanged application; isolated documentation demonstration account and recipes. Original contrast preserved."
   }
 ]

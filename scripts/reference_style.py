@@ -126,42 +126,42 @@ def hero(mobile=False):
  # The narrow variant keeps the same scene, color system and hierarchy.
  if mobile:
   b='<g transform="translate(0 0)">'+mountains()+'</g>'+globe(520,177,122)
-  b+=mr(27,12,.7)+txt(145,43,'RAFEEK | INTELLIGENCE OS',24,GOLD,800)+txt(145,70,'DATA ANALYTICS · AI · ML · SOFTWARE',13,WHITE,600)
+  b+=mr(27,12,.7)+txt(145,43,'RAFEEK | INTELLIGENCE OS',24,GOLD,800)+txt(145,70,'Aspiring AI/ML Engineer | Data Analyst | B.Sc. AIML Student',13,WHITE,600)
   b+=txt(38,142,'MOHAMMED',55,'url(#silver)',900,'class="headline" font-style="italic"')+txt(79,207,'RAFEEK',78,'url(#gold)',900,'class="headline" font-style="italic"')
   b+='<g transform="translate(-370 115) scale(.97)">'+laptop()+'</g>'
-  labels=[('bars','Aspiring Data Analyst'),('brain','AI & ML Student'),('code','Software Builder')]
+  labels=[('bars','AI/ML Engineer'),('brain','Data Analyst'),('code','B.Sc. AIML Student')]
   for i,(symbol,label) in enumerate(labels):
    x=23+i*205;b+=panel(x,424,194,38,CYAN,18)+glyph(symbol,x+12,432,21,GOLD if i==0 else CYAN)+txt(x+40,448,label,16,WHITE,700)
   b+=txt(25,504,'“',48,GOLD,900)+txt(62,498,'Final-year B.Sc. Artificial Intelligence',23)+txt(62,531,'& Machine Learning student, building',23)+txt(62,564,'practical, data-driven applications.',23)
   save('hero-mobile.svg',640,600,b,'RAFEEK | INTELLIGENCE OS — Mohammed Rafeek','Reference-styled mountain sunrise, globe and illustrative laptop. Analytics drawings are artwork, not actual application measurements.')
  else:
   b=mountains()+globe(834,111,157)+mr(57,2,.95)
-  b+=txt(222,34,'RAFEEK',27,WHITE,800)+txt(346,34,'|',27,WHITE,400)+txt(370,34,'INTELLIGENCE OS',27,GOLD,800,'letter-spacing="1"')+txt(220,60,'DATA ANALYTICS · AI · MACHINE LEARNING · SOFTWARE',13,WHITE,600,'letter-spacing="1.6"')
+  b+=txt(222,34,'RAFEEK',27,WHITE,800)+txt(346,34,'|',27,WHITE,400)+txt(370,34,'INTELLIGENCE OS',27,GOLD,800,'letter-spacing="1"')+txt(220,60,'Aspiring AI/ML Engineer | Data Analyst | B.Sc. AIML Student',12.5,WHITE,600,'letter-spacing="0"')
   b+=txt(181,115,'MOHAMMED',46,'url(#silver)',900,'class="headline" font-style="italic"')+txt(278,169,'RAFEEK',68,'url(#gold)',900,'class="headline" font-style="italic"')+laptop()
-  for x,w,symbol,label in [(161,179,'bars','Aspiring Data Analyst'),(348,161,'brain','AI & ML Student'),(517,164,'code','Software Builder')]:
+  for x,w,symbol,label in [(161,179,'bars','AI/ML Engineer'),(348,161,'brain','Data Analyst'),(517,164,'code','B.Sc. AIML Student')]:
    b+=panel(x,183,w,33,CYAN,16)+glyph(symbol,x+13,190,19,GOLD if symbol=='bars' else CYAN)+txt(x+42,204,label,13,WHITE,700)
   b+=txt(134,255,'“',46,GOLD,900)+txt(178,241,'Final-year B.Sc. Artificial Intelligence & Machine Learning student',15)+txt(178,260,'passionate about data analytics, machine learning and building',15)+txt(178,279,'practical, data-driven applications that solve real-world problems.',15)
   save('hero.svg',1024,296,b,'RAFEEK | INTELLIGENCE OS — Mohammed Rafeek','Vector recreation of the approved hero composition. The laptop analytics are decorative identity artwork, not a screenshot or model output.')
 
 def identity(mobile=False):
  w,h=(640,216) if mobile else (1024,68);b=panel(12,4,w-24,h-8,CYAN,13)
- cards=[('cap','B.Sc. AIML','Final Year'),('pin','Nehru Arts & Science','College, Coimbatore'),('target','Focus','Data Analytics | AI | ML'),('calendar','Goal','IT Career in 2027')]
+ cards=[('cap','B.Sc. AIML','Final Year'),('pin','Nehru Arts & Science','College, Coimbatore'),('target','Focus','Data Analytics | AI | ML'),('calendar','Goal','AI/ML & Data Analytics Career')]
  for i,(symbol,a,c) in enumerate(cards):
   x,y,cw=(22+(i%2)*306,18+(i//2)*98,294) if mobile else (29+i*250,15,239)
   if not mobile and i:b+=f'<path d="M{x-12} 12V57" stroke="#2c4c61"/>'
-  b+=glyph(symbol,x+8,y+6,37,GOLD if i>1 else CYAN)+txt(x+60,y+20,a,18 if mobile else 17,WHITE,700)+txt(x+60,y+43,c,16,WHITE)
+  b+=glyph(symbol,x+8,y+6,37,GOLD if i>1 else CYAN)+txt(x+60,y+20,a,18 if mobile else 17,WHITE,700)+txt(x+60,y+43,c,((14 if mobile else 12) if i==3 else 16),WHITE)
  save('identity-strip'+('-mobile' if mobile else '')+'.svg',w,h,b,'Education, college, data focus and 2027 career target')
 
 def stats_strip(data,mobile=False):
  w,h=(640,250) if mobile else (1024,70);b=panel(12,5,w-24,h-10,CYAN,14)
- cells=[('code','6','Projects',CYAN),('layers','2','Internships',GOLD),('award','Pending','Credentials',GOLD),('github',str(data.get('public_repositories','—')),'Public repos',WHITE),('bars','Building','Projects',GOLD),('bolt','Ongoing','Learning mode',GOLD)]
+ cells=[('code','6','Projects',CYAN),('layers','2','Internships',GOLD),('award','Ongoing','Learning',GOLD),('github',str(data.get('public_repositories','—')),'Public repos',WHITE),('bars','Building','Projects',GOLD),('bolt','Ongoing','Learning mode',GOLD)]
  for i,(symbol,value,label,color) in enumerate(cells):
   x,y,cw=(25+(i%3)*200,26+(i//3)*110,190) if mobile else (30+i*165,18,157)
   if symbol=='github':b+=icon('github',x,y+4,35,WHITE,prefix='stats-')
   else:b+=glyph(symbol,x,y+4,35,color)
   b+=txt(x+46,y+20,value,21 if len(value)>2 else 27,WHITE,800)+txt(x+46,y+40,label,12 if not mobile else 15,WHITE)
   if not mobile and i<5:b+=f'<path d="M{x+cw} 18V54" stroke="#426079"/>'
- return svg(w,h,b,'Factual profile summary — six projects, two internships, pending credential records and observed public repository count')
+ return svg(w,h,b,'Factual profile summary — six projects, two internships, continuous learning and observed public repository count')
 
 TECH=[('python','Python',BLUE,'P'),('sql','SQL',PURPLE,'P'),('microsoftexcel','Excel','#0edd79','P'),('powerbi','Power BI',GOLD,'L'),('pandas','Pandas','#d149bc','T'),('numpy','NumPy','#087dfc','T'),('scikitlearn','scikit-learn',ORANGE,'T'),('opencv','OpenCV','#cf447e','T'),('react','React',CYAN,'T'),('fastapi','FastAPI',TEAL,'T'),('git','Git','#ef691d','T'),('github','GitHub','#d9e4f4','T'),('vscode','VS Code',BLUE,'T')]
 def tech_cards(mobile=False):
@@ -215,19 +215,19 @@ def milestones(mobile=False):
   badge= '1 month' if i==0 else '2 months';bx=x+ww-(78 if not mobile else 110)
   b+=panel(bx,yy+11,66 if not mobile else 92,25,GREEN,12)+txt(bx+(33 if not mobile else 46),yy+28,badge,12 if not mobile else 16,WHITE,600,'text-anchor="middle"')
  x,y,ww=(350,5,284) if not mobile else (12,316,616)
- b+=panel(x,y,ww,199 if not mobile else 348,CYAN,18)+glyph('award',x+18,y+11,26,GOLD)+txt(x+54,y+32,'CERTIFICATIONS',23 if not mobile else 27,WHITE,800)
- for i,(name,label,color) in enumerate([('python','Python Basic',CYAN),('sql','SQL Basic',PURPLE)]):
+ b+=panel(x,y,ww,199 if not mobile else 348,CYAN,18)+glyph('award',x+18,y+11,26,GOLD)+(txt(x+54,y+32,'Certifications & Continuous Learning',27,WHITE,800) if mobile else txt(x+54,y+19,'Certifications &',15,WHITE,800)+txt(x+54,y+38,'Continuous Learning',15,WHITE,800))
+ for i,(name,label,color) in enumerate([('python','Python practice',CYAN),('sql','SQL practice',PURPLE)]):
   cw,ch=(118,126) if not mobile else (274,240);xx=x+16+i*(cw+12);yy=y+52
   b+=panel(xx,yy,cw,ch,color,15)+icon(name,xx+(cw-(48 if not mobile else 85))/2,yy+12 if not mobile else yy+28,48 if not mobile else 85,None,prefix='credential-')
-  b+=txt(xx+cw/2,yy+(86 if not mobile else 150),label,16 if not mobile else 24,WHITE,700,'text-anchor="middle"')+txt(xx+cw/2,yy+(110 if not mobile else 190),'Record pending',12 if not mobile else 21,GOLD,500,'text-anchor="middle"')
- b+=txt(x+16,y+(193 if not mobile else 327),'No verified credentials claimed.',12 if not mobile else 18,WHITE)
+  b+=txt(xx+cw/2,yy+(86 if not mobile else 150),label,16 if not mobile else 24,WHITE,700,'text-anchor="middle"')+txt(xx+cw/2,yy+(110 if not mobile else 190),'Fundamentals',12 if not mobile else 21,GOLD,500,'text-anchor="middle"')
+ b+=txt(x+16,y+(193 if not mobile else 327),'Foundations · ongoing learning.',12 if not mobile else 18,WHITE)
  x,y,ww=(648,5,366) if not mobile else (12,690,616)
  b+=panel(x,y,ww,199 if not mobile else 410,CYAN,18)+glyph('rocket',x+18,y+10,26,GOLD)+txt(x+54,y+32,'CAREER ROADMAP',23 if not mobile else 27,WHITE,800)
- rows=[('AI & ML foundations','Studying',GREEN),('Python, SQL & Excel','Practiced',GREEN),('Analytics, statistics & DSA','Learning',PURPLE),('Placement preparation','Planned',BLUE),('IT career · 2027','Target 2027',PURPLE)]
+ rows=[('Python, SQL & Excel','Practiced',GREEN),('Analytics · ML · vision','Learning',GREEN),('Software · statistics · DSA','Learning',PURPLE),('Power BI · aptitude · interviews','Planned',BLUE),('AI/ML & Data Analytics · 2027','Target 2027',PURPLE)]
  for i,(label,status,color) in enumerate(rows):
   yy=y+58+i*(27 if not mobile else 66);b+=f'<circle cx="{x+24}" cy="{yy}" r="6" fill="{color if i<2 else PANEL}" stroke="{color}" stroke-width="2"/>'+txt(x+38,yy+5,label,12 if not mobile else 22,WHITE)
   bx=x+ww-(87 if not mobile else 155);b+=panel(bx,yy-10,75 if not mobile else 137,21 if not mobile else 31,color,10)+txt(bx+(37.5 if not mobile else 68),yy+5 if not mobile else yy+12,status,10 if not mobile else 19,WHITE,500,'text-anchor="middle"')
- save('milestones'+('-mobile' if mobile else '')+'.svg',w,h,b,'Reported internships, pending certificate records and truthful career-learning roadmap')
+ save('milestones'+('-mobile' if mobile else '')+'.svg',w,h,b,'Reported internships, continuous learning and truthful career-learning roadmap')
 
 def footer(mobile=False):
  w,h=(640,310) if mobile else (1024,215);b=''

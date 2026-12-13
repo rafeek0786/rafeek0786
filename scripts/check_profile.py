@@ -20,7 +20,7 @@ class Links(HTMLParser):
 def main():
  readme=(ROOT/'README.md').read_text(encoding='utf-8',errors='strict')
  for name in PROJECTS:assert 'https://github.com/rafeek0786/'+name in readme,name
- assert 'MarketMind AI – Small Business Sales Intelligence Platform' in readme
+ assert 'MarketMind AI — Small Business Sales Intelligence Platform' in readme
  assert 'unresolved' in readme.lower() and 'wake-word' in readme.lower()
  assert 'Nehru Arts and Science College, Coimbatore' in readme
  for file in ROOT.rglob('*.md'):
@@ -38,7 +38,7 @@ def main():
  first=readme.index('<details>\n<summary>My Local Startup Commands</summary>');last=readme.index('</details>',first)+len('</details>')
  startup=readme[first:last]
  assert hashlib.sha256(startup.encode()).hexdigest()==(ROOT/'data/startup-section.sha256').read_text().strip(),'Startup instructions changed'
- assert startup.count('scripts/start.py')==5 and 'Set-Location' not in startup
+ assert startup.count('scripts/start.py')==5 and startup.count('Set-Location')==1 and '--server.port 8606' in startup
  svgs=list((ROOT/'assets').rglob('*.svg'));assert len(svgs)>=30
  for file in svgs:
   text=file.read_text(encoding='utf-8');tree=ET.fromstring(text)
@@ -72,5 +72,5 @@ def main():
   assert all(isinstance(row['count'],int) and row['count']>=0 and 0<=row['level']<=4 for row in data['calendar'])
  total=sum(file.stat().st_size for folder in (ROOT/'assets',ROOT/'docs/screenshots') for file in folder.rglob('*') if file.is_file())
  assert total<3*1024*1024,'Profile artwork/image budget exceeded'
- print(f'PASS: six projects, preserved startup commands, UTF-8/local/HTML links, {len(svgs)} safe responsive SVGs, five genuine screenshot hashes, public-data schema; assets {total/1024:.0f} KiB.')
+ print(f'PASS: six projects, preserved startup commands, UTF-8/local/HTML links, {len(svgs)} safe responsive SVGs, six genuine screenshot hashes, public-data schema; assets {total/1024:.0f} KiB.')
 if __name__=='__main__':main()

@@ -1,0 +1,14 @@
+{
+  "assets/hero.svg": "1d51d5234b6411469b122a3ae220f475fbcc6b9da5e17a1aec6cad10bae49c33",
+  "assets/hero-mobile.svg": "59481c8843780ddeeed8cfe3b185b63cb2d9a8dee8a8cb14b888e8109e790656",
+  "assets/identity-strip.svg": "1181cebe2ea9075ef47dee5f5b0f4d7359422ae32ac6e765ad1284700b7d2815",
+  "assets/identity-strip-mobile.svg": "a84ff503320f68db5e525d3de34d46dd3f85135c4d21145bddb12ea8cceb5e74",
+  "assets/milestones.svg": "8514393fa8e618500469738305881f0c52492ef9be60a33d938045a1cbfbba98",
+  "assets/milestones-mobile.svg": "76667aeea78c0cf37bf4ee71a0ef66bad10405a49bf192fa3cec188bb14d54c0",
+  "assets/experience.svg": "8514393fa8e618500469738305881f0c52492ef9be60a33d938045a1cbfbba98",
+  "assets/experience-mobile.svg": "76667aeea78c0cf37bf4ee71a0ef66bad10405a49bf192fa3cec188bb14d54c0",
+  "assets/roadmap.svg": "8514393fa8e618500469738305881f0c52492ef9be60a33d938045a1cbfbba98",
+  "assets/roadmap-mobile.svg": "76667aeea78c0cf37bf4ee71a0ef66bad10405a49bf192fa3cec188bb14d54c0",
+  "assets/stats-strip.svg": "8b0259c6ac8f7c0cb6002c6bfc5ccc7d8b25738a95434d4b98b2aef4567f0189",
+  "assets/stats-strip-mobile.svg": "1165f6926daaf0a08b6301307e313d06d8427d47486d24cd1dd55a1a506d22c0"
+}
