@@ -154,12 +154,12 @@ def identity(mobile=False):
 
 def stats_strip(data,mobile=False):
  w,h=(640,250) if mobile else (1024,70);b=panel(12,5,w-24,h-10,CYAN,14)
- cells=[('code','6','Projects',CYAN),('layers','2','Internships',GOLD),('award','Ongoing','Learning',GOLD),('github',str(data.get('public_repositories','—')),'Public repos',WHITE),('bars','Building','Projects',GOLD),('bolt','Ongoing','Learning mode',GOLD)]
+ cells=[('code','6','Projects',CYAN),('layers','2','Internships',GOLD),('award','Continuous','Learning',GOLD),('github',str(data.get('public_repositories','—')),'Public repos',WHITE),('bars','Hands-on','Development',GOLD),('bolt','2027','Career Target',GOLD)]
  for i,(symbol,value,label,color) in enumerate(cells):
   x,y,cw=(25+(i%3)*200,26+(i//3)*110,190) if mobile else (30+i*165,18,157)
   if symbol=='github':b+=icon('github',x,y+4,35,WHITE,prefix='stats-')
   else:b+=glyph(symbol,x,y+4,35,color)
-  b+=txt(x+46,y+20,value,21 if len(value)>2 else 27,WHITE,800)+txt(x+46,y+40,label,12 if not mobile else 15,WHITE)
+  b+=txt(x+46,y+20,value,19.5 if value=='Continuous' and not mobile else (21 if len(value)>2 else 27),WHITE,800)+txt(x+46,y+40,label,12 if not mobile else 15,WHITE)
   if not mobile and i<5:b+=f'<path d="M{x+cw} 18V54" stroke="#426079"/>'
  return svg(w,h,b,'Factual profile summary — six projects, two internships, continuous learning and observed public repository count')
 
